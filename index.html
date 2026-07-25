@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Document</title>
+     <!-- font awesome cdnjs link -->
+    <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!-- tailwind daisy UI -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <!-- css link -->
+      <link rel="stylesheet" href="assets/css/eCommerce.css">
+</head>
+<body>
+    <header class="flex justify-between px-3 py-3 items-center fixed z-60 top-0 left-0  relative">
+        <h1 class="font-bold text-xl">Sparkel</h1>
+        <nav class="hidden  sm:flex sm:gap-7 sm:font-semibold">
+            <a href="/index.html">Home</a>
+            <a href="#">About</a>
+              <a href="#">Collection</a>
+              <a href="#">Blog</a>
+              <a href="#">Fashion</a>
+        </nav>
+       <div class="hidden  sm:flex sm:gap-2 sm:items-center">
+       <i class="fa-solid fa-magnifying-glass"></i>
+       <i class="fa-solid fa-user-group"></i>
+       <a href="cart.html" class="text-[#6a3c1a] font-semibold" id="cartCount">Cart (0)</a>
+       </div>
+       <!-- hamburger btn -->
+        <a href="#" id="mobile-btn" class="sm:hidden md:hidden"> <svg width="24" height="16" viewBox="0 0 24 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.33334 16C0.95556 16 0.639116 15.872 0.384005 15.616C0.128894 15.36 0.000893487 15.0436 4.5977e-06 14.6667C-0.000884291 14.2898 0.127116 13.9733 0.384005 13.7173C0.640894 13.4613 0.957338 13.3333 1.33334 13.3333H22.6667C23.0444 13.3333 23.3613 13.4613 23.6173 13.7173C23.8733 13.9733 24.0009 14.2898 24 14.6667C23.9991 15.0436 23.8711 15.3604 23.616 15.6173C23.3609 15.8742 23.0444 16.0018 22.6667 16H1.33334ZM1.33334 9.33333C0.95556 9.33333 0.639116 9.20533 0.384005 8.94933C0.128894 8.69333 0.000893487 8.37689 4.5977e-06 8C-0.000884291 7.62311 0.127116 7.30667 0.384005 7.05067C0.640894 6.79467 0.957338 6.66667 1.33334 6.66667H22.6667C23.0444 6.66667 23.3613 6.79467 23.6173 7.05067C23.8733 7.30667 24.0009 7.62311 24 8C23.9991 8.37689 23.8711 8.69378 23.616 8.95067C23.3609 9.20756 23.0444 9.33511 22.6667 9.33333H1.33334ZM1.33334 2.66667C0.95556 2.66667 0.639116 2.53867 0.384005 2.28267C0.128894 2.02667 0.000893487 1.71022 4.5977e-06 1.33333C-0.000884291 0.956444 0.127116 0.64 0.384005 0.384C0.640894 0.128 0.957338 0 1.33334 0H22.6667C23.0444 0 23.3613 0.128 23.6173 0.384C23.8733 0.64 24.0009 0.956444 24 1.33333C23.9991 1.71022 23.8711 2.02711 23.616 2.284C23.3609 2.54089 23.0444 2.66844 22.6667 2.66667H1.33334Z" fill="black"/>
+</svg></a>
+       <!-- hamburger menu hidden -->
+        <div id="mobile-menu" class="hidden  flex-col gap-3 absolute z-50 top-full right-0 w-[30%] px-5 py-5 bg-[white] font-medium text-base">
+            <a href="index.html">Home</a>
+            <a href="#">About</a>
+              <a href="#">Collection</a>
+              <a href="#">Blog</a>
+              <a href="#">Fashion</a>
+              <a href="cart.html" class="text-[#6a3c1a] font-semibold" id="cartCount">Cart (0)</a>
+        </div>
+    </header>
+    <!-- hero section -->
+     <section class="bg-[#6a3c1a] flex flex-col text-white gap-4 rounded-lg mx-4 my-5 sm:flex-row sm:gap-7">
+     <!-- content -->
+      <div class="flex flex-col gap-3 px-6 py-10 sm:w-1/2">
+        <p class="font-medium text-center sm:text-start">TRENDY FASHION ZONE</p>
+        <h2 class="font-bold text-3xl text-center sm:text-start">We <i class="fa-solid fa-asterisk "></i> Always Build <span class="underline">Stunning </span> Fashion Experiences </h2>
+        <div class="flex justify-center gap-2 sm:text-xs sm:justify-start">
+            <a href="#" class="bg-black rounded-full px-4 py-1">Shop Now</a>
+            <a href="#" class="inline-flex items-center gap-1 rounded-full px-5 py-1 border border-white backdrop-blur-sm"><i class="fa-solid fa-play"></i>Watch Trending</a>
+        </div>
+      </div>
+    <!-- img -->
+     <div class="sm:flex sm:items-end sm:h-auto sm:w-1/2">
+        <img src="assets/images/woman hero image.png" alt="lady in polka dot dress" class="w-full h-60 object-contain  sm:self-end sm:object-fill sm:max-w-full ">
+     </div>
+     </section>
+
+     <!-- scrollbar second section -->
+      <section class="py-2 border-b border-gray-300  overflow-hidden md:py-4">
+        <!-- original set -->
+         <div class="flex gap-6 w-max items-center animate-scroll font-bold text-[13px] md:text-[16px] md:gap-8">
+          <div class="flex items-center gap-2"><img src="assets/images/portrait-kids-wearing-yellow.jpg" alt="kids image" class="w-10 h-10 rounded-xl object-contain"> <p>Kids Hub <span class="text-[#6a3c1a]">2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/front-view-man-looking-away-with-copy-space.jpg" alt="man doing fashion image" class="w-10 h-10 rounded-xl object-contain" ><p>Season 10 <span class="font-light">2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/fashionable-man-woman-posing-with-copy-space.jpg" alt="fashionable man woman image" class="w-10 h-10 rounded-xl object-contain"><p>New Collection <span>2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/portrait-smiling-afro-american-woman.jpg" alt="afro woman smiling image" class="w-10 h-10 rounded-xl object-contain"><p>Women Style <span>2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/medium-shot-man-with-braids-portrait.jpg" alt="fashion man with braids" class="w-10 h-10 rounded-xl object-contain"><p>Black Wears <span>2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/medium-shot-man-with-braids-portrait (1).jpg" alt="fashionable man with braids" class="w-10 h-10 rounded-xl object-contain"><p>Vintage style <span>2026</span></p></div>
+           <!-- duplicate set -->
+           <div class="flex gap-6">
+          <div class="flex items-center gap-2"><img src="assets/images/portrait-kids-wearing-yellow.jpg" alt="kids image" class="w-10 h-10 rounded-xl object-contain"> <p>Kids Hub <span class="text-[#6a3c1a]">2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/front-view-man-looking-away-with-copy-space.jpg" alt="man doing fashion image" class="w-10 h-10 rounded-xl object-contain" ><p>Season 10 <span>2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/fashionable-man-woman-posing-with-copy-space.jpg" alt="fashionable man woman image" class="w-10 h-10 rounded-xl object-contain"><p>New Collection <span>2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/portrait-smiling-afro-american-woman.jpg" alt="afro woman smiling image" class="w-10 h-10 rounded-xl object-contain"><p>Women Style <span>2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/medium-shot-man-with-braids-portrait.jpg" alt="fashion man with braids" class="w-10 h-10 rounded-xl object-contain"><p>Black Wears <span>2026</span></p></div>
+          <div class="flex items-center gap-2"><img src="assets/images/medium-shot-man-with-braids-portrait (1).jpg" alt="fashionable man with braids" class="w-10 h-10 rounded-xl object-contain"><p>Vintage style <span>2026</span></p></div>
+         </div>
+         </div>
+      </section>
+
+      <!-- third section -->
+       <section class="text-center mx-4 my-5 font-bold">
+        <h2>Browse through our carefully carted collection of high-qaulity clothing & accessories featuring  the latest trends and styles ----- <span class="text-[#6a3c1a]"><i class="fa-solid fa-asterisk "></i></span></h2>
+       </section>
+
+       <!-- fourth section -->
+        <section class="flex mx-4 my-5 flex-col gap-2">
+          <div class="flex justify-between">
+            <h3 class="font-bold text-xl">2023 New Arrivals</h3>
+            <a href="#" class="bg-black rounded-full px-4 py-1 text-white text-xs">Shop Now</a>
+          </div>
+          <!-- cards -->
+           <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <!-- first card -->
+            <a href="product1.html">
+               <div class="flex flex-col  px-3 py-3 gap-1">
+              <img src="assets/images/blue33.jpg" alt="woman in full pink outfit" class="w-150 h-130 sm:h-70 object-fill rounded-lg">
+              <div class="flex justify-between gap-8">
+                <div class="flex flex-col gap-1">
+                  <h4 class="font-semibold text-sm">Full Slave outfit</h4>
+                  <p class="text-[#6a3c1a] text-sm">$147.00</p>
+                </div>
+                <div>
+                  <span class="font-bold text-xl text-[blue]">•</span>
+                  <span class="font-bold text-xl text-[green]">•</span>
+                  <span class="font-bold text-xl text-[black]">•</span>
+                </div>
+              </div>
+             </div>
+            </a>
+            <!-- second card -->
+             <a href="product2.html">
+              <div class="flex flex-col  px-3 py-3 gap-1">
+              <img src="assets/images/headwarmer33.jpg" alt="woman in full pink outfit" class="w-150 h-150 sm:h-70 object-fill rounded-lg ">
+              <div class="flex justify-between gap-8">
+                <div class="flex flex-col gap-1">
+                  <h4 class="font-semibold text-sm">Full Slave outfit</h4>
+                  <p class="text-[#6a3c1a] text-sm">$147.00</p>
+                </div>
+                <div>
+                  <span class="font-bold text-xl text-[blue]">•</span>
+                  <span class="font-bold text-xl text-[green]">•</span>
+                  <span class="font-bold text-xl text-[black]">•</span>
+                </div>
+              </div>
+             </div>
+             </a>
+            <!-- third card -->
+            <a href="product3.html">
+               <div class="flex flex-col  px-3 py-3 gap-1">
+              <img src="assets/images/suit11.jpg" alt="woman in full pink outfit" class="w-150 h-150 sm:h-70 object-fill rounded-lg ">
+              <div class="flex justify-between gap-8">
+                <div class="flex flex-col gap-1">
+                  <h4 class="font-semibold text-sm">Full Slave outfit</h4>
+                  <p class="text-[#6a3c1a] text-sm">$147.00</p>
+                </div>
+                <div>
+                  <span class="font-bold text-xl text-[blue]">•</span>
+                  <span class="font-bold text-xl text-[green]">•</span>
+                  <span class="font-bold text-xl text-[black]">•</span>
+                </div>
+              </div>
+             </div>
+            </a>
+           </div>
+        </section>
+
+        <!-- fifth section -->
+         <section class="grid grid-cols-1 gap-3 mx-4 my-5 sm:grid-cols-2">
+          <!-- first card -->
+           <div class="relative rounded-2xl overflow-hidden h-[300px]">
+            <img src="assets/images/woman-with-socks-having-pumpkin-grapefruit-her-feet.jpg" alt="fruits on socks" class="h-full w-full object-cover">
+            <!-- the tansparent cover/overlay -->
+             <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+             <!-- first text bottom left-->
+              <div class="absolute text-white left-5 bottom-20">
+                <h2 class="text-2xl font-bold">New Releases</h2>
+                <p class="text-sm">Presenting new trends of 2026</p>
+              </div>
+              <!-- second text button rows -->
+               <div class="absolute bottom-5 left-5 flex gap-2 items-center">
+                <a href="#" class="bg-black rounded-full px-4 py-1 text-white text-xs">2026 Look</a>
+                 <a href="#" class="inline-flex items-center gap-1 rounded-full px-5 py-1 border border-white text-white text-xs backdrop-blur-sm"><i class="fa-solid fa-play"></i>Watch Trending</a>
+               </div>
+           </div>
+           <!-- second and third card -->
+            <div class="flex flex-col gap-3">
+              <!-- second card-->
+               <div class="relative overflow-hidden rounded-2xl h-[190px]"> 
+                <!-- image -->
+                <img src="assets/images/woman-legs-with-christmas-socks-with-gift-box.jpg" alt="woman in christmas socks" class="w-full h-full object-cover">
+                <!-- the tansparent cover/overlay -->
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                <!-- text wrapped in white border -->
+                 <div class="absolute inset-4 flex flex-col justify-between p-4 rounded-2xl border border-white/70 ">
+                  <!-- top left -->
+                  <a href="#" class="inline-flex self-start items-center gap-1  border border-white/70 text-xs text-white rounded-full px-4 py-1 backdrop-blur-sm"><i class="fa-solid fa-play"></i>Watch Trending</a>
+                  <!-- bottom left -->
+                   <div class="text-white">
+                    <h2 class="text-lg font-bold">Trendy Fashion</h2>
+                    <p class="text-xs text-white">New in town • Winter fashion</p>
+                   </div>
+                 </div>
+               </div>
+               <!-- third card-->
+                <div class="bg-[#6a3c1a] flex justify-between p-3 h-[100px] rounded-2xl">
+                  <!-- left -->
+                   <div class="flex flex-col gap-1">
+                    <button class="bg-white px-3 py-1 text-xs font-semibold text-[#6a3c1a] rounded-full">SUBSCRIBE</button>
+                    <p class="text-white text-sm font-semibold"></p>
+                   </div>
+                   <!-- right -->
+                    <div class="flex flex-col gap-2">
+                      <!-- images -->
+                      <div class="flex items-center">
+                        <img src="assets/images/confident-business-woman-.jpg" alt="female profile pic" class="h-6 w-6 object-cover rounded-full ring-[#6a3c1a]">
+                        <img src="assets/images/confident-african-businesswoman-.jpg" alt="female profile pic" class="h-6 w-6 object-cover rounded-full ring-2 ring-[#6a3c1a] -ml-2">
+                        <img src="assets/images/-positive-dark-skinned-student-woman-.jpg" alt="female profile pic" class="h-6 w-6 object-cover rounded-full ring-2 ring-[#6a3c1a] -ml-2">
+                      </div>
+                      <!-- arrow -->
+                       <button class="w-7 h-7 flex items-center justify-center bg-white rounded-full text-[#6a3c1a] font-bold text-lg"></button>
+                    </div>
+                </div>
+            </div>
+         </section>
+
+         <!-- sixth section -->
+          <section class="relative overflow-hidden rounded-2xl mx-4 my-5">
+            <img src="assets/images/studio-photo-african-black-woman-stylish-dress-white-sunglasses.jpg" alt="woman in polka dot dress" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+            <button class="absolute w-full left-2 right-2 bottom-5 border border-white/70 text-sm text-center text-white rounded-full px-4 py-1 backdrop-blur-sm">Shop Now</button>
+          </section> 
+
+          <!-- eigth section -->
+           <section class="grid grid-col-1 gap-5 sm:grid-col-2">
+            <!-- left -->
+             <div class="flex flex-col gap-5">
+              <h2 class="text-2xl font-extrabold leading-tight">Style is A Way To Say <br> Who You Are Without Having </h2>
+              <div class="flex gap-1 font-extrabold items-center leading-tight">
+              <span>To Speak</span>
+              <span class="border-t border-dashed border-[#6a3c1a] w-30 "></span>
+              <i class="fa-solid fa-asterisk text-[#6a3c1a] font-extrabold text-2xl"></i>
+              </div>
+              <!-- button -->
+               <button class="bg-black rounded-full px-4 py-1 text-white text-xs font-semibold w-fit">Shop Now</button>
+               <!-- card rows -->
+                <div class="flex gap-4">
+                  <!-- imgage -->
+                   <div class="w-1/2 rounded-2xl overflow-hidden h-{140px}">
+                    <img src="assets/images/beautiful-womanflowing-brown-hair-.jpg" alt="woman with flowing brown hair">
+                   </div>
+                   <!-- card -->
+                    <div class="flex flex-col gap-2 p-5 bg-[#6a3c1a] rounded-2xl mt-6 ">
+                      <span class="bg-white px-4 py-1 rounded-full text-black text-xs w-fit">2023 LookBook</span>
+                      <h3 class="text-white text-lg font-bold leading-snug">GEt 29% Off This Holiday Using The Code <br> <span class="text-black">#Fashion</span></h3>
+                    </div>
+                </div>
+             </div>
+             <!-- right -->
+              <div class="flex flex-col gap-5">
+                <!-- image -->
+                <div class="rounded-2xl h-[200] bg-[#6a3c1a] ">
+                <img src="assets/images/woman hero image.png" alt="woman in polkadot dress" class="w-full h-60 object-contain  sm:object-fill sm:max-w-full">
+                </div>
+                <!-- text -->
+                 <div class="flex gap-4 items-center">
+                  <!-- left -->
+                  <div class="flex gap-1 items-center"> <i class="fa-solid fa-asterisk text-[#6a3c1a] font-extrabold text-2xl"></i> <span class="border-t border-dashed border-[#6a3c1a] w-5"></span></div>
+                  <!-- right -->
+                   <div class="flex flex-col p-2 gap-3">
+                    <p class="font-semibold text-base">"Clothes and manners do not make the man, but when he is made, they greatly improve his apperance"</p>
+                    <span class="text-[#6a3c1a] text-xs">- Arthur Asho</span>
+                   </div>
+                 </div>
+              </div>
+           </section>
+            
+            <!-- footer -->
+             <footer class="flex flex-col gap-8 text-white p-5 sm:p-10 mx-4 my-5 bg-[#6a3c1a] rounded-2xl">
+              <!-- top -->
+                <div class="flex flex-col-reverse justify-center gap-5 sm:flex-row sm:justify-between">
+             <!-- left on desktop revere on mobile -->
+              <div class="flex flex-col gap-10 sm:w-1/2">
+                <!-- links -->
+                 <div class="flex gap-3 sm:gap-5">
+                  <!-- first -->
+                   <div class="flex flex-col gap-6 justify-center text-xs sm:justify-start">
+                    <p class="font-bold text-sm">Shop</p>
+                    <a href="#">Fashion</a>                    
+                    <a href="#">Gift Cards</a>                    
+                    <a href="#">Store Location</a>                    
+                    <a href="#">Refer a Friend</a>                    
+                   </div>
+                  <!-- second -->
+                   <div class="flex flex-col gap-4 text-xs ">
+                    <p class="font-bold text-sm">About</p>
+                    <a href="#">Our Story</a>                    
+                    <a href="#">Wholesale</a>                    
+                    <a href="#">Connect</a>                    
+                    <a href="#">Trends</a>                    
+                    <a href="#">Press</a>                    
+                   </div>
+                  <!-- third -->
+                   <div class="flex flex-col gap-4 text-xs ">
+                    <p class="font-bold text-sm">Shop</p>
+                    <a href="#">Contact Us</a>                    
+                    <a href="#">FAQ</a>                    
+                    <a href="#">Accessibility</a>                    
+                   </div>
+                 </div>
+                 <!-- social media icons -->
+              </div>
+              <!-- right on desktop revere on mobile -->
+               <div class="flex flex-col gap-4 sm:w-1/2">
+                <h1 class="font-extrabold text-center text-3xl sm:text-start">Newsletter</h1>
+                <p class="text-sm text-center sm:text-start">GEt the latest about us and <span class="font-semibold">sign-up to get 10% off</span> today Never miss a single promo</p>
+                <div class="flex items-center border border-gray-300 rounded-full ">
+                  <input type="email" name="" placeholder="Enter email address" id="" class="w-full text-xs p-2 border-none">
+                  <span class="bg-white rounded-full px-4 py-1 text-[#6a3c1a] text-base font-bold">SUBCRIBE</span>
+                </div>
+               </div>
+              </div>
+              <!-- bottom -->
+              <div class="flex justify-between  text-white text-xs">
+                <p>© 2026 Sprinke Digital AllRights Reserved</p>
+              <div class="flex gap-4">
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy & Policy</a>
+              </div>
+              </div>
+             </footer>
+ <!-- javascript -->
+ <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

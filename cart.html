@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- font awesome cdnjs link -->
+    <link
+      rel="stylesheet"
+      href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- tailwind daisy UI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- css link -->
+    <link rel="stylesheet" href="/assets/css/eCommerce.css" />
+  </head>
+  <body class="min-h-screen w-full">
+    <header class="flex justify-between px-3 py-3 items-center  z-60 top-0 left-0 relative" >
+      <h1 class="font-bold text-xl"> Cart</h1>
+      <nav class="hidden sm:flex sm:gap-7 sm:font-semibold">
+        <a href="index.html">Home</a>
+        <a href="#">About</a>
+        <a href="#">Collection</a>
+        <a href="#">Blog</a>
+        <a href="#">Fashion</a>
+      </nav>
+      <div class="hidden sm:flex sm:gap-2 sm:items-center">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-user-group"></i>
+        <a href="cart.html" class="text-[#6a3c1a] font-semibold"  id="cartCount" id="cartCount">Cart (0)</a>
+      </div>
+      <!-- hamburger btn -->
+      <a href="#" id="mobile-btn" class="sm:hidden md:hidden">
+        <svg
+          width="24"
+          height="16"
+          viewBox="0 0 24 16"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M1.33334 16C0.95556 16 0.639116 15.872 0.384005 15.616C0.128894 15.36 0.000893487 15.0436 4.5977e-06 14.6667C-0.000884291 14.2898 0.127116 13.9733 0.384005 13.7173C0.640894 13.4613 0.957338 13.3333 1.33334 13.3333H22.6667C23.0444 13.3333 23.3613 13.4613 23.6173 13.7173C23.8733 13.9733 24.0009 14.2898 24 14.6667C23.9991 15.0436 23.8711 15.3604 23.616 15.6173C23.3609 15.8742 23.0444 16.0018 22.6667 16H1.33334ZM1.33334 9.33333C0.95556 9.33333 0.639116 9.20533 0.384005 8.94933C0.128894 8.69333 0.000893487 8.37689 4.5977e-06 8C-0.000884291 7.62311 0.127116 7.30667 0.384005 7.05067C0.640894 6.79467 0.957338 6.66667 1.33334 6.66667H22.6667C23.0444 6.66667 23.3613 6.79467 23.6173 7.05067C23.8733 7.30667 24.0009 7.62311 24 8C23.9991 8.37689 23.8711 8.69378 23.616 8.95067C23.3609 9.20756 23.0444 9.33511 22.6667 9.33333H1.33334ZM1.33334 2.66667C0.95556 2.66667 0.639116 2.53867 0.384005 2.28267C0.128894 2.02667 0.000893487 1.71022 4.5977e-06 1.33333C-0.000884291 0.956444 0.127116 0.64 0.384005 0.384C0.640894 0.128 0.957338 0 1.33334 0H22.6667C23.0444 0 23.3613 0.128 23.6173 0.384C23.8733 0.64 24.0009 0.956444 24 1.33333C23.9991 1.71022 23.8711 2.02711 23.616 2.284C23.3609 2.54089 23.0444 2.66844 22.6667 2.66667H1.33334Z"
+            fill="black"
+          /></svg></a>
+      <!-- hamburger menu hidden -->
+      <div
+        id="mobile-menu"
+        class="hidden flex-col gap-3 absolute z-50 top-full right-0 w-[30%] px-5 py-5 bg-[white] font-medium text-base"
+      >
+        <a href="index.html">Home</a>
+        <a href="#">About</a>
+        <a href="#">Collection</a>
+        <a href="#">Blog</a>
+        <a href="#">Fashion</a>
+        <a href="cart.html" class="text-[#6a3c1a] font-semibold" id="cartCount">Cart (0)</a>
+      </div>
+    </header>
+    <!-- content -->
+    <main class="flex gap-5 flex-col items-center justify-center">
+      <!-- empty cart ui -->
+       <div class="flex gap-5 flex-col items-center justify-center" id="emptyCart">
+        <img src="assets/images/empty cart.png" alt="an empty shoppingcart" class="w-150 h-120 object-contain sm:object-fill sm:max-w-full">
+
+       <h3 class="text-4xl font-bold">Your cart is empty</h3>
+
+       <p class="text-gray-600 text-xl">Add products while you shop, so they'll they be ready for checkout later</p>
+        
+       </div>
+      <!-- products -->
+       <div class="hidden w-200 flex flex-col gap-4 items-center absolute bottom-80 border-b py-4" id="cartItems" ></div>
+       <!-- price summary-->
+       <div class="hidden  absolute bottom-30 flex gap-3 flex-col items-center justify-center" id="cartSummary">
+        <p class="flex justify-between font-bold text-xl text-[#6a3c1a] gap-4">Subtotal: <span id="subtotal">$0.00</span></p> 
+        <p class="flex justify-between font-bold text-xl text-[#6a3c1a] gap-4">Tax (10%):<span id="tax">$0.00</span></p> 
+        <p class="flex justify-between font-bold text-xl text-[#6a3c1a] gap-4">Total: <span id="total">$0.00</span></p> 
+        <a href="checkout.html" class="bg-[#6a3c1a] w-100 text-center text-white py-2 px-4 rounded-md hover:bg-[#5a2c0a]">Checkout</a>
+       </div>
+       
+    </main>
+
+    <!-- javascript and jquery -->
+    <script type="module" src="./assets/js/cart.js"></script>
+  </body>
+</html>

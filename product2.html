@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- font awesome cdnjs link -->
+    <link
+      rel="stylesheet"
+      href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- tailwind daisy UI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- css link -->
+    <link rel="stylesheet" href="assets/css/eCommerce.css" />
+  </head>
+  <body class="min-h-screen w-full">
+    <header
+      class="flex justify-between px-3 py-3 items-center fixed z-60 top-0 left-0 relative"
+    >
+      <h1 class="font-bold text-xl">Product Cart</h1>
+      <nav class="hidden sm:flex sm:gap-7 sm:font-semibold">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Collection</a>
+        <a href="#">Blog</a>
+        <a href="#">Fashion</a>
+      </nav>
+      <div class="hidden sm:flex sm:gap-2 sm:items-center">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-user-group"></i>
+        <a href="cart.html" class="text-[#6a3c1a] font-semibold" id="cartCount">Cart (0)</a>
+      </div>
+      <!-- hamburger btn -->
+      <a href="#" id="mobile-btn" class="sm:hidden md:hidden">
+        <svg
+          width="24"
+          height="16"
+          viewBox="0 0 24 16"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M1.33334 16C0.95556 16 0.639116 15.872 0.384005 15.616C0.128894 15.36 0.000893487 15.0436 4.5977e-06 14.6667C-0.000884291 14.2898 0.127116 13.9733 0.384005 13.7173C0.640894 13.4613 0.957338 13.3333 1.33334 13.3333H22.6667C23.0444 13.3333 23.3613 13.4613 23.6173 13.7173C23.8733 13.9733 24.0009 14.2898 24 14.6667C23.9991 15.0436 23.8711 15.3604 23.616 15.6173C23.3609 15.8742 23.0444 16.0018 22.6667 16H1.33334ZM1.33334 9.33333C0.95556 9.33333 0.639116 9.20533 0.384005 8.94933C0.128894 8.69333 0.000893487 8.37689 4.5977e-06 8C-0.000884291 7.62311 0.127116 7.30667 0.384005 7.05067C0.640894 6.79467 0.957338 6.66667 1.33334 6.66667H22.6667C23.0444 6.66667 23.3613 6.79467 23.6173 7.05067C23.8733 7.30667 24.0009 7.62311 24 8C23.9991 8.37689 23.8711 8.69378 23.616 8.95067C23.3609 9.20756 23.0444 9.33511 22.6667 9.33333H1.33334ZM1.33334 2.66667C0.95556 2.66667 0.639116 2.53867 0.384005 2.28267C0.128894 2.02667 0.000893487 1.71022 4.5977e-06 1.33333C-0.000884291 0.956444 0.127116 0.64 0.384005 0.384C0.640894 0.128 0.957338 0 1.33334 0H22.6667C23.0444 0 23.3613 0.128 23.6173 0.384C23.8733 0.64 24.0009 0.956444 24 1.33333C23.9991 1.71022 23.8711 2.02711 23.616 2.284C23.3609 2.54089 23.0444 2.66844 22.6667 2.66667H1.33334Z"
+            fill="black"
+          /></svg></a>
+      <!-- hamburger menu hidden -->
+      <div
+        id="mobile-menu"
+        class="hidden flex-col gap-3 absolute z-50 top-full right-0 w-[30%] px-5 py-5 bg-[white] font-medium text-base"
+      >
+        <a href="eCommarece.html">Home</a>
+        <a href="#">About</a>
+        <a href="#">Collection</a>
+        <a href="#">Blog</a>
+        <a href="#">Fashion</a>
+        <a href="cart.html" class="text-[#6a3c1a] font-semibold">Cart (0)</a>
+      </div>
+    </header>
+    <!-- content -->
+    <main class="flex flex-col justify-center">
+      <!-- products -->
+      <section class="flex flex-col gap-5 m-6">
+        <!-- top -->
+        <div class="flex items-center justify-between">
+          <!-- left -->
+          <div class="flex items-center gap-4">
+            <div class="bg-gray-300 rounded-full size-14 px-2 py-5">
+              <p class="font-extrabold text-[8px]">YOUNGLA</p>
+            </div>
+            <div class="font-bold text-sm">
+              <p>YoungLA</p>
+              <p>4.9 <i class="fa-solid fa-star"></i> (347k)</p>
+            </div>
+          </div>
+          <!-- right -->
+          <a
+            href="/"
+            class="font-bold text-sm rounded-full border border-grey-400 p-2"
+            >Visit store</a
+          >
+        </div>
+
+        <!-- product and detail -->
+        <div class="flex gap-10">
+          <!-- main image horizontal thumbanails -->
+          <div class="flex flex-[3] flex-col gap-3">
+            <img
+              src="assets/images/headwarmer33.jpg"
+              alt="woman wearing blue"
+              class="object-contain size-100 rounded-2xl"
+            />
+            <!-- horizontal image and icons -->
+            <div class="flex flex-3 items-center gap-3">
+              <img
+                src="assets/images/headwarmer22.jpg"
+                alt="girl wearing blue sweatshirt"
+                class="object-contain size-20 rounded-2xl"
+              />
+              <img
+                src="assets/images/headwarmer11.jpg"
+                alt="girl wearing blue sweatshirt"
+                class="object-contain size-20 rounded-2xl"
+              />
+              <div
+                class="shadow-[0_5px_8px_rgba(0,0,0,0.2)] rounded-full text-2xl px-1 py-2 size-12"
+              >
+                <i class="fa-solid fa-chevron-right"></i>
+              </div>
+              <div
+                class="shadow-[0_5px_8px_rgba(0,0,0,0.2)] rounded-full text-2xl px-1 py-2 size-12"
+              >
+                <i class="fa-solid fa-chevron-left"></i>
+              </div>
+            </div>
+          </div>
+          <!-- image detail -->
+          <div class="flex flex-[7] flex-col gap-7">
+            <!-- top -->
+            <div class="flex items-center justify-between">
+              <!-- right -->
+              <div class="flex flex-col gap-2">
+                <div>
+                  <h2 class="font-bold text-2xl">W532 After Dark Hoodie</h2>
+                  <div class="text-sm">
+                    <span>⭐⭐⭐⭐⭐</span>
+                    <span class="font-semibold underline">292 ratings</span>
+                  </div>
+                </div>
+                <p
+                  class="font-bold text-sm bg-gray-300 w-fit rounded-full px-2 py-1"
+                >
+                  1k+ bought in past month
+                </p>
+                <p class="font-semibold text-2xl">$52.00</p>
+              </div>
+              <!-- left -->
+              <div
+                class="rounded-full shadow-[0_5px_8px_rgba(0,0,0,0.2)] size-8 text-2xl"
+              >
+                <i class="fa-solid fa-ellipsis"></i>
+              </div>
+            </div>
+            <!-- bottom -->
+            <div class="flex flex-col gap-4">
+              <!-- horizontal images -->
+              <div class="text-sm font-semibold">
+                <p>Color Black</p>
+                <div class="flex gap-3">
+                  <img
+                    src="assets/images/headwarmer33.jpg"
+                    alt="girl wearing blue sweatshirt"
+                    class="object-contain size-20 rounded-full"
+                  />
+                  <img
+                    src="assets/images/headwarmer22.jpg"
+                    alt="girl wearing blue sweatshirt"
+                    class="object-contain size-20 rounded-full"
+                  />
+                  <img
+                    src="assets/images/headwarmer11.jpg"
+                    alt="girl wearing blue sweatshirt"
+                    class="object-contain size-20 rounded-full"
+                  />
+                </div>
+              </div>
+              <!-- size detail -->
+              <div>
+                <p class="text-sm font-semibold">Size Small</p>
+                <div class="flex gap-5 font-semibold">
+                  <span class="bg-gray-300 line-through rounded-full p-3"
+                    >XSmall</span
+                  >
+                  <span class="border border-gray-300 rounded-full p-3"
+                    >XSmall</span
+                  >
+                  <span class="border border-gray-300 rounded-full p-3"
+                    >XSmall</span
+                  >
+                  <span class="border border-gray-300 rounded-full p-3"
+                    >Large</span
+                  >
+                  <span class="bg-gray-300 line-through rounded-full p-3"
+                    >XLarge</span
+                  >
+                </div>
+              </div>
+              <!-- Quantity -->
+              <div>
+                <p class="text-sm font-semibold">Quantity</p>
+                <div
+                  class="flex gap-3 rounded-full items-center border w-fit p-2 border-gray-300"
+                >
+                  <i class="fa-solid fa-minus"></i>
+                  <span class="font-bold text-lg">1</span>
+                  <i class="fa-solid fa-plus"></i>
+                </div>
+              </div>
+              <!-- cta btns -->
+              <button
+               id="addToCartBtn"
+              data-id="2"
+              data-name="pink headwarmer"
+              data-price="55.00"
+              data-image="assets/images/headwarmer33.jpg"
+                class="text-white font-bold rounded-full p-3 bg-[#6a3c1a]" 
+              >
+                Add to cart
+              </button>
+              <button class="text-white font-bold rounded-full p-3 bg-black">
+                Buy now
+              </button>
+              <div class="flex justify-center gap-10">
+                <button
+                  class="flex items-center gap-2 font-bold shadow-[0_5px_8px_rgba(0,0,0,0.2)] p-3 w-[300px] justify-center rounded-full text-black">
+                  <i class="fa-regular fa-heart"></i><span>Favourite</span>
+                </button>
+                <button class="flex items-center gap-2 font-bold shadow-[0_5px_8px_rgba(0,0,0,0.2)] p-3 w-[300px] justify-center rounded-full text-black">
+                 <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                 <span>Buy now</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- end -->
+    </main>
+
+    <!-- javascript and jquery -->
+    <script type="module" src="./assets/js/product.js"></script>
+  </body>
+</html>
